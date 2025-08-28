@@ -1,0 +1,30 @@
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background:url(foto.jpg);
+}
+
+.card {
+  border-radius: 15px;
+  transition: transform 0.2s;
+  position: relative; 
+  left: 50%; 
+  top: 0%; 
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.navbar-logo {
+  width: 40px;  
+  height: auto;
+  transition: transform 0.3s ease; 
+}
+
+.navbar-logo:hover {
+  transform: scale(1.3); 
+}

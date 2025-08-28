@@ -1,0 +1,29 @@
+.navbar-logo {
+  width: 40px;  
+  height: auto;
+  transition: transform 0.3s ease; 
+}
+
+.navbar-logo:hover {
+  transform: scale(1.3); 
+}
+
+.img-p {
+  width: 100%;   
+  height: auto;
+  border-radius: 10px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: url(foto.jpg);
+  color: white;
+}
+
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+}
+.card-body {
+  color: black; 
+}
